@@ -6,6 +6,8 @@ The compiler checks, lowers, and builds Warp programs. Its output is meant for a
 
 **Status: design stage.** There is no working compiler yet — no parser, no checker, no code generator. Development starts from the language specification in [warp-lang/warp](https://github.com/warp-lang/warp).
 
+`warpc` is written in Warp. It is built by a bootstrap compiler written in Rust ([decision 0001](https://github.com/warp-lang/warp/blob/main/docs/decisions/0001-bootstrap-compiler-in-rust.md)), and until `warpc` can build itself the two implementations must agree on the corpus — item for item, diagnostic for diagnostic — with the bootstrap as the reference until `warpc` passes parity and `warpc` as the reference after.
+
 ## What it will do
 
 1. **Parse into a canonical syntax tree.** One grammar, one formatter, one tree shape, so every edit produces a minimal and predictable diff.
