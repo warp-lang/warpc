@@ -10,9 +10,9 @@ Read this file before you do anything else.
 
 That means:
 
-1. **Find or file an issue first.** Search the tracker for an existing issue that already covers the work. If there is one, use it and say so. If there is not, open one before you write any code, and describe the symptom and the expected behavior, not the implementation.
+1. **Find or file an issue first.** Search this repository's GitHub issues for one that already covers the work. If there is one, use it and say so. If there is not, open one before you write any code, and describe the symptom and the expected behavior, not the implementation.
 2. **One issue, one PR.** Do not bundle unrelated fixes into a PR because you noticed them along the way. File a separate issue for each one and leave it for its own PR.
-3. **Every PR closes its issue.** Put `Closes <issue>` on its own line in the PR description — the issue code (`Closes OLI-12`) for an issue in the project tracker, `Closes #12` for a GitHub issue on this repository. A PR without a closing reference is not ready for review.
+3. **Every PR closes its issue.** Put `Closes #<issue-number>` on its own line in the PR description. A PR without a closing reference is not ready for review.
 4. **Never push directly to `main`.** Work on a branch, open the PR, and let it be reviewed and merged.
 5. **Do not merge your own PR** unless the owner explicitly asks for that specific merge.
 
@@ -20,6 +20,7 @@ If you are blocked on an issue, say so on the issue and stop. Do not silently wi
 
 ## Issues
 
+- **Where:** issues are GitHub issues on this repository. File and discuss them there, not in a separate tracker or a file in the repo.
 - **Title:** the observable symptom, stated in the present tense. "Checker accepts a call with an undeclared effect", not "Fix effect checking".
 - **Body:** a minimal reproduction or the exact input, what happens now, what should happen, and the spec section or issue in [warp-lang/warp](https://github.com/warp-lang/warp) that governs it.
 - **Scope:** a single, reviewable unit of work. If it needs "and also", it is two issues.
