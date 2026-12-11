@@ -21,14 +21,14 @@ If you are blocked on an issue, say so on the issue and stop. Do not silently wi
 ## Issues
 
 - **Where:** issues are GitHub issues on this repository. File and discuss them there, not in a separate tracker or a file in the repo.
-- **Title:** the observable symptom, stated in the present tense. "Checker accepts a call with an undeclared effect", not "Fix effect checking".
+- **Title:** the observable symptom, stated in the present tense, prefixed with its type: "BUG: Checker accepts a call with an undeclared effect", not "Fix effect checking". The eight types are defined once, in [how the repositories work](https://github.com/warp-lang/warp/blob/main/docs/repositories.md) §7, and a type is also a label (`type/…`).
 - **Body:** a minimal reproduction or the exact input, what happens now, what should happen, and the spec section or issue in [warp-lang/warp](https://github.com/warp-lang/warp) that governs it.
 - **Scope:** a single, reviewable unit of work. If it needs "and also", it is two issues.
 - **Labels:** apply the best-fitting existing label. Do not invent new ones without asking.
 
 ## Pull requests
 
-- **Title:** matches the change, e.g. `Reject calls with undeclared effects`.
+- **Title:** matches the change and repeats its issue's type prefix, e.g. `BUG: Reject calls with undeclared effects`.
 - **Description:** `Closes #<n>`, then what changed, which diagnostics or IR output differ, and how a reviewer can verify it. Include the before and after diagnostic text when diagnostics change.
 - **Size:** the smallest change that resolves the issue.
 - **Checks:** run formatting, the build, and the test suite before opening the PR, and say in the description what you ran and what it printed. Never claim a check passed that you did not run. A new test that reproduces the issue is part of the fix.
