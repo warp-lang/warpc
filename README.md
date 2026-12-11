@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/warp-lang/.github/main/profile/warp-logo-white.svg">
+    <img src="https://raw.githubusercontent.com/warp-lang/.github/main/profile/warp-logo.svg" alt="Warp" width="260">
+  </picture>
+</p>
+
 # warpc
 
 `warpc` is the compiler for [Warp](https://github.com/warp-lang/warp), a statically typed language designed to be written by fleets of AI agents working in parallel and reviewed by humans.
