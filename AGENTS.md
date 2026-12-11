@@ -2,7 +2,7 @@
 
 Instructions for agents (and humans) working in the `warpc` repository: the Warp compiler.
 
-Read this file before you do anything else.
+Read this file before you do anything else. How this repository works with [warp-lang/warp](https://github.com/warp-lang/warp) — how a cross-repository change is sequenced, how `SPEC.lock` pins the specification, where the corpus lives, and what a merge requires — is defined in that repository's [docs/repositories.md](https://github.com/warp-lang/warp/blob/main/docs/repositories.md).
 
 ## The one rule everything else follows
 
